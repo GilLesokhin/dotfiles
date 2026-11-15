@@ -9,17 +9,18 @@
 {
   // Agents
   "agent": {
-    "sidebar_side": "right",
+    "threads_sidebar": {"position": "right"},
+    "default_profile": "ask",
     "dock": "right",
     "default_model": {
       "effort": "medium",
       "enable_thinking": true,
       "provider": "openai-subscribed",
-      "model": "gpt-5.4-mini",
+      "model": "gpt-6-luna",
     },
     "thread_summary_model": {
       "provider": "openai-subscribed",
-      "model": "gpt-5.4-mini",
+      "model": "gpt-6-luna",
     },
   },
 
@@ -28,8 +29,8 @@
   "project_panel": { "dock": "left", "hide_root": true },
   "outline_panel": { "dock": "left" },
   "git_panel": { "dock": "left" },
-  //"git": { "inline_blame": { "enabled": false } },
-
+  "git": { "inline_blame": { "enabled": false } },
+  "markdown_preview": { "open_markdown_files_in_preview": true },
   "telemetry": { "diagnostics": false, "metrics": false },
 
   // Fonts
@@ -45,19 +46,12 @@
     "cursor_shape": "bar",
   },
 
-  // Themes
-  "theme": "Catppuccin Mocha - No Italics",
-  "icon_theme": "Catppuccin Mocha",
-  "theme_overrides": {
-    "Kanagawa Wave - No Italics": {
-      "text.muted": "#DCD7BAB0",
-      "border.variant": "#DCD7BAB0",
-      "syntax": {
-        "punctuation": { "color": "#8a8980" },
-        "punctuation.bracket": { "color": "#8a8980" },
-        "punctuation.special": { "color": "#8a8980" },
-        "punctuation.list_marker": { "color": "#8a8980" },
-      },
+    "feature_flags": {
+      "notebooks": "on",
+      "tabular-data-preview": "on"
     },
-  },
+
+  // Themes
+  "theme": "Vercel Dark",
+  "icon_theme": "Material Icon Theme"
 }
