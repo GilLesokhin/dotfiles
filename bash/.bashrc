@@ -3,6 +3,8 @@
 # =============================================================================
 
 # --- Prompt (Starship) ----------------------------------------------------
+# Real path, not the ~/.config symlink: windows_starship (git_status on /mnt/c) cannot follow it.
+export STARSHIP_CONFIG="$HOME/dotfiles/starship/.config/starship.toml"
 eval "$(starship init bash)"
 
 # --- Zoxide (smart cd) ----------------------------------------------------
