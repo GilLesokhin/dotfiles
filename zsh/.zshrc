@@ -103,7 +103,6 @@ alias gcad='git commit -a --amend'
 alias c='opencode'
 alias cx='printf "\033[2J\033[3J\033[H" && claude --permission-mode auto'
 alias t='tmux attach || tmux new -s Work'
-alias y='yazi'
 n() { if [ "$#" -eq 0 ]; then command nvim .; else command nvim "$@"; fi; }
 
 # --- cd override with zoxide ----------------------------------------------
