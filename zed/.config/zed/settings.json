@@ -22,14 +22,22 @@
       "provider": "openai-subscribed",
       "model": "gpt-6-luna",
     },
+    "commit_message_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6-luna",
+    },
   },
 
   // Panel
   "collaboration_panel": { "dock": "left", "button": false },
   "project_panel": { "dock": "left", "hide_root": true },
   "outline_panel": { "dock": "left" },
-  "git_panel": { "dock": "left" },
-  "git": { "inline_blame": { "enabled": false } },
+  "git_panel": { "group_by": "staging",
+                 "sort_by": "path",
+                 "tree_view": false,
+                 "dock": "left" },
+  "git": { "diff_base": "head",
+           "inline_blame": { "enabled": false } },
   "markdown_preview": { "open_markdown_files_in_preview": true },
   "telemetry": { "diagnostics": false, "metrics": false },
 
