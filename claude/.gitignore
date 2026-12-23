@@ -1,0 +1,12 @@
+# ~/.claude also holds logins and chat history, and this repo is public.
+# Ignore everything except the files and folders listed here.
+/.claude/*
+!/.claude/settings.json
+!/.claude/statusline-command.sh
+!/.claude/CLAUDE.md
+!/.claude/keybindings.json
+!/.claude/agents/
+!/.claude/commands/
+!/.claude/hooks/
+!/.claude/rules/
+!/.claude/output-styles/

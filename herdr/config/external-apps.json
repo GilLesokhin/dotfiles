@@ -1,0 +1,28 @@
+{
+  "apps": [
+    {
+      "id": "zed",
+      "label": "Zed",
+      "targets": [
+        "file",
+        "folder"
+      ],
+      "launch": {
+        "windows": {
+          "command": "zed",
+          "args": [
+            "{repo}",
+            "{path}"
+          ],
+          "at": [
+            "{repo}",
+            "{path}:{line}:{column}"
+          ]
+        }
+      }
+    },
+    "vscode",
+    "obsidian",
+    "textedit"
+  ]
+}

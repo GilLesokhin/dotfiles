@@ -1,0 +1,8 @@
+{
+  "model": "opus",
+  "theme": "dark",
+  "statusLine": {
+    "type": "command",
+    "command": "node /mnt/c/Users/GilnE/.config/herdr-app/mods/agent-usage/claude-statusline.mjs -- bash /home/gil/.claude/statusline-command.sh"
+  }
+}
