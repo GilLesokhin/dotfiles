@@ -61,7 +61,9 @@
     "shift-f2": "space.rename",
     "alt-shift-u": "mod.open:agent-usage",
     "alt-g": "layout.toggle:panel",
-    "alt-shift-z": "file-explorer.undo"
+    "alt-shift-z": "file-explorer.undo",
+    "alt-shift-left": "back-and-forward.back",
+    "alt-shift-right": "back-and-forward.forward"
   },
   "terminal": {
     "ctrl-backspace": "send:\u0017",

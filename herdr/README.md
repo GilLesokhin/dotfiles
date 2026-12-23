@@ -5,13 +5,19 @@ My Herdr setup on Windows, copied by `sync.sh`:
     ./sync.sh save       # Herdr -> here, then review and commit
     ./sync.sh restore    # here -> Herdr
 
+## Layouts
+
+- `Herdr-gil`: my main one, with usage and the Power Tools status bar (`hide-names`, `back-and-forward`).
+- `Herdr-simple`: Herdr's original with only `file-explorer`, `git-panel` and `top-bar` swapped in.
+
 ## Where the mods come from
 
 Apache 2.0 (see `LICENSE` and `NOTICE`).
 
 - `top-bar`: changed copy of Herdr's `sheet-tabs` 0.1.21. Adds the Open in Zed button and a Git label.
-- Everything else: [herdr-powertools](https://github.com/stefanoginella/herdr-powertools), commit a84ac5f.
+- Everything else: [herdr-powertools](https://github.com/stefanoginella/herdr-powertools), commit 8af8a82.
   - `agent-usage`: changed, no forecast line in the sidebar (`glance.js`).
+  - `hide-names`: changed, no machine name in the status bar (`main.js`).
   - `file-explorer`: changed, opens WSL files in Zed (`external-apps.js`, `menu.js`).
 
 ## Font
