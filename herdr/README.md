@@ -15,6 +15,7 @@ My Herdr setup on Windows, copied by `sync.sh`:
 Apache 2.0 (see `LICENSE` and `NOTICE`).
 
 - `top-bar`: changed copy of Herdr's `sheet-tabs` 0.1.21. Adds the Open in Zed button and a Git label.
+- `new-tab-menu`: changed copy of Herdr's `new-menu` 0.1.21 without Copilot (VS Code brings it). Hide more agents in its `HIDDEN` list. The + in `top-bar` opens it.
 - Everything else: [herdr-powertools](https://github.com/stefanoginella/herdr-powertools), commit 8af8a82.
   - `agent-usage`: changed, no forecast line in the sidebar (`glance.js`).
   - `hide-names`: changed, no machine name in the status bar (`main.js`).
