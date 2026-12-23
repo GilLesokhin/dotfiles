@@ -13,3 +13,7 @@ Apache 2.0 (see `LICENSE` and `NOTICE`).
 - Everything else: [herdr-powertools](https://github.com/stefanoginella/herdr-powertools), commit a84ac5f.
   - `agent-usage`: changed, no forecast line in the sidebar (`glance.js`).
   - `file-explorer`: changed, opens WSL files in Zed (`external-apps.js`, `menu.js`).
+
+## Font
+
+`Geist Bolder` is [Geist](https://github.com/vercel/geist-font) with each weight relabelled one step up (Medium as Regular, and so on). SIL Open Font License, see `config/fonts/GeistBolder-OFL.txt`.

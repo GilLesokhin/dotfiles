@@ -27,5 +27,6 @@
   "terminal_scroll_speed": 1,
   "telemetry": false,
   "minimum_contrast": 1,
-  "appearance": "dark"
+  "appearance": "dark",
+  "ui_font": "Geist Bolder"
 }

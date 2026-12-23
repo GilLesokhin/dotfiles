@@ -12,7 +12,8 @@ app=${HERDR_CONFIG:-/mnt/c/Users/GilnE/.config/herdr-app}
 mods=(agent-usage editor-links file-editor file-explorer git-diff git-panel
       pane-menu powertools-settings top-bar)
 files=(keys.json settings.json external-apps.json layouts/main-usage.json
-       themes/vercel-dark.json themes/vercel-light.json)
+       themes/vercel-dark.json themes/vercel-light.json
+       fonts/GeistBolder-{Regular,Medium,SemiBold,Bold}.ttf fonts/GeistBolder-OFL.txt)
 
 [[ -d $app/mods ]] || { echo "Herdr config not found: $app" >&2; exit 1; }
 # Windows files all look executable from WSL, so permissions are not copied.
