@@ -11,7 +11,7 @@ app=${HERDR_CONFIG:-/mnt/c/Users/GilnE/.config/herdr-app}
 # Only the mods added on top of Herdr's own. Add new ones here.
 mods=(agent-usage editor-links file-editor file-explorer git-diff git-panel
       pane-menu powertools-settings top-bar)
-files=(keys.json settings.json external-apps.json layouts/main-usage.json
+files=(keys.json settings.json external-apps.json layouts/Herdr-gil.json
        themes/vercel-dark.json themes/vercel-light.json
        fonts/GeistBolder-{Regular,Medium,SemiBold,Bold}.ttf fonts/GeistBolder-OFL.txt)
 
