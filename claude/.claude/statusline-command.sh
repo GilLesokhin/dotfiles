@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Claude Code status line, one line in the Starship prompt's style:
-#   model │ $directory$python │ $git_branch$git_status │ context bar
+#   model effort │ $directory$python │ $git_branch$git_status │ context bar
 # Reads the status line JSON on stdin.
 
 export STARSHIP_CONFIG="$HOME/dotfiles/starship/.config/starship.toml"
@@ -10,9 +10,10 @@ export STARSHIP_SHELL=   # plain ANSI colours, no zsh %{ %} wrappers
 mapfile -t v < <(jq -r '
   (.workspace.current_dir // .cwd // ""),
   (.model.display_name // ""),
-  (.context_window.used_percentage | if type == "number" then round else "" end)
+  (.context_window.used_percentage | if type == "number" then round else "" end),
+  (.effort.level // "")
 ' 2>/dev/null)
-cwd=${v[0]} model=${v[1]} ctx=${v[2]}
+cwd=${v[0]} model=${v[1]} ctx=${v[2]} effort=${v[3]}
 
 off=$'\033[0m'
 sep=$'  \033[90m│\033[0m  '
@@ -57,7 +58,7 @@ trap finish EXIT
 
 [ -n "$cwd" ] && cd "$cwd" 2>/dev/null || cwd=$PWD
 
-[ -n "$model" ] && printf '%s' $'\033[1;36m'"$model$off$sep"
+[ -n "$model" ] && printf '%s' $'\033[1;36m'"$model$off${effort:+ $'\033[90m'$effort$off}$sep"
 
 if ! command -v starship >/dev/null 2>&1; then
   printf '\033[1;36m%s\033[0m' "${cwd/#$HOME/\~}"
